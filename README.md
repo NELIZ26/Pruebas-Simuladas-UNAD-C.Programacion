@@ -14,4 +14,4 @@ Este sistema implementa una arquitectura orientada a objetos en Python para la e
 ## 🛠️ Instrucciones de Ejecución
 1. Clona este repositorio en tu máquina local:
    ```bash
-   git clone [https://github.com/tu-usuario/nombre-del-repo.git](https://github.com/tu-usuario/nombre-del-repo.git)
+   git clone https://github.com/NELIZ26/Pruebas-Simuladas-UNAD-C.Programacion.git
