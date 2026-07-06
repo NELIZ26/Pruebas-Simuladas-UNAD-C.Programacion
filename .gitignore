@@ -1,0 +1,18 @@
+# Archivos compilados de Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Entornos virtuales (si los llegan a usar)
+venv/
+env/
+.env/
+
+# Archivos de registro (Logs)
+*.log
+app.log
+
+# Configuraciones locales de IDEs y sistemas operativos
+.vscode/
+.idea/
+.DS_Store
